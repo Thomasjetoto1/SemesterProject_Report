@@ -1,0 +1,156 @@
+% !TEX root = projekt.tex
+\newcommand{\TODO}[1]{\textcolor{red}{\textbf{TODO:} #1}}
+
+\chapter{Introduction}\label{ch:intro}
+\TODO{Motivation, goals, expected application areas and outcomes, structure of the report.}
+
+\chapter{Machine Learning and Anomaly Detection in Embedded Systems}\label{ch:ml}
+
+\section{Machine Learning Fundamentals}\label{sec:ml-basics}
+\TODO{ML basics, learning models, ML workflow figure etc.}
+
+\section{Anomaly Detection}\label{sec:and}
+\TODO{Anomaly types, label settings, method families, metrics etc.}
+
+\begin{table}[ht]
+  \centering
+  \caption{Comparison of anomaly detection method families with respect to embedded deployment.}
+  \label{tab:and-methods}
+  \begin{tabularx}{\textwidth}{@{}lXXl@{}}
+    \toprule
+    \textbf{Family} & \textbf{Principle} & \textbf{Pros / cons} & \textbf{Ref.} \\
+    \midrule
+    Option 1 & \TODO{} & \TODO{} & \TODO{} \\
+    Option 2 & \TODO{} & \TODO{} & \TODO{} \\
+    Option 3 & \TODO{} & \TODO{} & \TODO{} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Machine Learning on Embedded Devices}\label{sec:embedded-ml}
+\TODO{Deployment options for ML in embedded systems and their trade-offs.}
+
+\section{Embedded Platforms for Machine Learning}\label{sec:platforms}
+\TODO{Platform overview and comparison table.}
+
+\begin{table}[ht]
+  \centering
+  \caption{Overview of candidate embedded platforms.}
+  \label{tab:platforms}
+  \begin{tabularx}{\textwidth}{@{}lXXXX@{}}
+    \toprule
+    \textbf{Platform} & \textbf{metric 1} & \textbf{matric 2} & \textbf{metric 3} & \textbf{e.g. Observable runtime data} \\
+    \midrule
+    Option 1 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    Option 2 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    Option 3 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Applications, Datasets and Reported Results}\label{sec:ml-results}
+\TODO{Table of embedded AnD works + short discussion.}
+
+\begin{table}[ht]
+  \centering
+  \caption{Selected works on ML-based anomaly detection on embedded platforms.}
+  \label{tab:ml-related}
+  \begin{tabularx}{\textwidth}{@{}lXXXX@{}}
+    \toprule
+    \textbf{Work} & \textbf{Application} & \textbf{Platform} & \textbf{Method / dataset} & \textbf{Result} \\
+    \midrule
+    Work 1 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    Work 2 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    Work 3 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Summary}\label{sec:ml-summary}
+\TODO{The important findings / conclusions and own choices.}
+
+\chapter{Exploitation of Embedded Devices}\label{ch:eed}
+
+\section{Attack Surface and Threat Model}\label{sec:attack-surface}
+\TODO{Attack surface, attacker models etc.}
+
+\section{Exploitation Techniques}\label{sec:exploitation}
+\TODO{A classification of attack methods, with examples...}
+
+\section{Conventional Countermeasures and Their Limits}\label{sec:countermeasures}
+\TODO{Prevention mechanisms / why detection is (still)needed.}
+
+\section{Anomaly-Based Detection of Exploitation}\label{sec:and-eed}
+\TODO{Detection approaches per data source (+ comparison table?).}
+
+\begin{table}[ht]
+  \centering
+  \caption{Anomaly-based approaches for detecting exploitation of embedded devices.}
+  \label{tab:eed-related}
+  \begin{tabularx}{\textwidth}{@{}lXXXX@{}}
+    \toprule
+    \textbf{Work} & \textbf{Data source} & \textbf{Model} & \textbf{Platform} & \textbf{Result / limitation} \\
+    \midrule
+    Work 1 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    Work 2 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    Work 3 & \TODO{} & \TODO{} & \TODO{} & \TODO{} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Datasets for Exploitation Detection}\label{sec:eed-datasets}
+\TODO{Public datasets and what's missing (gap).}
+
+\section{Summary: Which Approaches Make Sense}\label{sec:eed-summary}
+\TODO{A summary of what approach works with my idea of the thesis}
+
+\chapter{Problem Selection and Analysis of Possible Solutions}\label{ch:problem}
+
+\section{Choice of the Embedded Platform}\label{sec:platform-choice}
+\TODO{Chosen platform and why?}
+
+\section{Selected Exploitation Problem}\label{sec:selected-problem}
+\TODO{My chosen EED scenario and threat model to analyze.}
+
+\section{Possible ML-Based Anomaly Detection Solutions}\label{sec:candidate-solutions}
+\TODO{A bit of a summary on the findings / summaries above.}
+
+\section{Expected Problems and Typical Workarounds}\label{sec:problems}
+\TODO{In case there are obvious problems/gaps with the chosen solution...}
+
+\chapter{Proposed Solution}\label{ch:proposal}
+
+\section{Architecture and Workflow}\label{sec:architecture}
+\TODO{Architecture figure and try to describe how the solution will work.}
+
+\section{Technologies and Tools}\label{sec:tools}
+\TODO{Tools table of all the software / hardware etc needed.}
+
+\section{Baseline Dataset}\label{sec:dataset}
+\TODO{Dataset design and current status...}
+
+\section{Environment for ML-Based Anomaly Detection}\label{sec:environment}
+\TODO{Environment and current status.}
+
+\section{Evaluation Methodology}\label{sec:evaluation}
+\TODO{How the solution will be evaluated, what metrics used etc.}
+
+\chapter{Plan for the Summer Semester}\label{ch:plan}
+\begin{table}[ht]
+  \centering
+  \caption{Work plan for the summer semester.}
+  \label{tab:plan}
+  \begin{tabularx}{\textwidth}{@{}lX@{}}
+    \toprule
+    \textbf{Period} & \textbf{Assigned Work} \\
+    \midrule
+    February 2027          & \TODO{} \\
+    March 2027             & \TODO{} \\
+    April 2027             & \TODO{} \\
+    May 2027 (until 19.5.) & \TODO{} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\chapter{Conclusion}\label{ch:conclusion}
+\TODO{Final Conclusion, wrapping up everything from the report!}
